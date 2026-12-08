@@ -1,6 +1,7 @@
 # HPA-B (conservadora): CPU em 80% do request ou memória média acima de 400Mi por pod,
 # 1 a 4 réplicas, sobe 1 pod por minuto e só desce depois de 5 minutos estável.
-# A memória usa valor absoluto porque, em repouso, as apps já ocupam boa parte do request.
+# A memória usa valor absoluto: em repouso o memory-bound já ocupa ~65% do request, e uma
+# meta percentual seria ultrapassada com uma ou duas requisições simultâneas.
 apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:

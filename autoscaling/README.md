@@ -54,7 +54,7 @@ Conferência: `kubectl top pods -n atividade5` deve mostrar o consumo dos pods, 
 | Subida | sem espera, até dobrar a cada 15 s | após 60 s estável, 1 pod por minuto |
 | Descida | após 60 s estável, rápida | após 300 s estável, 1 pod por minuto |
 
-A memória da HPA-B usa valor absoluto (`AverageValue`) porque, em repouso, o memory-bound (2 workers) já ocupa cerca de 90% do request de 256Mi, e o cpu-bound cerca de 85% do de 128Mi. Uma meta percentual faria o HPA escalar sem nenhuma carga.
+A memória da HPA-B usa valor absoluto (`AverageValue`) porque, em repouso, o memory-bound (2 workers) já ocupa cerca de 167Mi, 65% do request de 256Mi. Cada requisição dele aloca 64MB, então uma meta de 80% seria ultrapassada com uma ou duas requisições simultâneas, e o HPA escalaria praticamente com qualquer carga. Com valor absoluto, o limite representa quanta memória a carga acrescentou. Em repouso, o cpu-bound usa cerca de 33Mi e o io-bound cerca de 40Mi.
 
 **VPA (vertical).** Muda os requests e limits dos pods, recriando-os (`updateMode: Recreate`).
 
