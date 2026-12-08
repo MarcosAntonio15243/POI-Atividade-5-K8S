@@ -1,0 +1,737 @@
+>>> cpu-bound | baseline | 13:08:20
+horizontalpodautoscaler.autoscaling "cpu-bound-hpa" deleted from atividade5 namespace
+No resources found
+deployment.apps/cpu-bound configured
+service/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "cpu-bound" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+[2026-12-08 13:10:02,683] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 13:10:02,683] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 13:10:02,684] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 13:10:02,684] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:10:02,684] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:10:02,684] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:12:03,071] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 6 users at 6.00 spawn rate
+[2026-12-08 13:12:03,071] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 6 users at a rate of 6.00 per second
+[2026-12-08 13:12:03,072] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 6} (6 total users)
+[2026-12-08 13:15:02,721] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 15 users at 15.00 spawn rate
+[2026-12-08 13:15:02,721] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 15 users at a rate of 15.00 per second
+[2026-12-08 13:15:02,722] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 15} (15 total users)
+[2026-12-08 13:18:03,629] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:18:03,629] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:18:09,652] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:20:03,096] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 13:20:03,116] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 13:20:03,160] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /matriz?tamanho=200                                                              965    87(9.02%) |   3423       7   14816   2400 |    1.61        0.15
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       965    87(9.02%) |   3423       7   14816   2400 |    1.61        0.15
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /matriz?tamanho=200                                                                  2400   3000   5100   7700   8300   8700  11000  13000  14816  14816  14816    965
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           2400   3000   5100   7700   8300   8700  11000  13000  14816  14816  14816    965
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+84                 GET /matriz?tamanho=200: RemoteDisconnected('Remote end closed connection without response')        
+3                  GET /matriz?tamanho=200: HTTPError('502 Server Error: Bad Gateway for url: /matriz?tamanho=200')    
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/cpu-bound/baseline
+>>> cpu-bound | hpa-a já feito, pulando
+>>> cpu-bound | hpa-b | 13:20:07
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+service/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "cpu-bound" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+horizontalpodautoscaler.autoscaling/cpu-bound-hpa created
+[2026-12-08 13:21:54,223] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 13:21:54,224] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 13:21:54,224] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 13:21:54,224] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:21:54,224] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:21:54,225] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:23:54,611] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 6 users at 6.00 spawn rate
+[2026-12-08 13:23:54,611] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 6 users at a rate of 6.00 per second
+[2026-12-08 13:23:54,612] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 6} (6 total users)
+[2026-12-08 13:26:55,195] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 15 users at 15.00 spawn rate
+[2026-12-08 13:26:55,196] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 15 users at a rate of 15.00 per second
+[2026-12-08 13:26:55,197] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 15} (15 total users)
+[2026-12-08 13:29:54,881] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:29:54,882] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:30:00,906] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:31:54,338] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 13:31:54,354] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 13:31:54,397] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /matriz?tamanho=200                                                             1310   113(8.63%) |   2241      10   30094   1300 |    2.18        0.19
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1310   113(8.63%) |   2241      10   30094   1300 |    2.18        0.19
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /matriz?tamanho=200                                                                  1300   2100   2600   3000   4200   6700   8500  11000  30000  30000  30000   1310
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           1300   2100   2600   3000   4200   6700   8500  11000  30000  30000  30000   1310
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+78                 GET /matriz?tamanho=200: RemoteDisconnected('Remote end closed connection without response')        
+27                 GET /matriz?tamanho=200: HTTPError('502 Server Error: Bad Gateway for url: /matriz?tamanho=200')    
+8                  GET /matriz?tamanho=200: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6701): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/cpu-bound/hpa-b
+>>> cpu-bound | vpa-a | 13:31:58
+horizontalpodautoscaler.autoscaling "cpu-bound-hpa" deleted from atividade5 namespace
+No resources found
+deployment.apps/cpu-bound configured
+service/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "cpu-bound" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/cpu-bound-vpa created
+[2026-12-08 13:33:43,742] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 13:33:43,742] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 13:33:43,743] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 13:33:43,743] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:33:43,743] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:33:43,743] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:35:44,152] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 6 users at 6.00 spawn rate
+[2026-12-08 13:35:44,152] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 6 users at a rate of 6.00 per second
+[2026-12-08 13:35:44,153] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 6} (6 total users)
+[2026-12-08 13:38:43,769] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 15 users at 15.00 spawn rate
+[2026-12-08 13:38:43,769] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 15 users at a rate of 15.00 per second
+[2026-12-08 13:38:43,770] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 15} (15 total users)
+[2026-12-08 13:41:44,425] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:41:44,426] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:41:50,444] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:43:43,830] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 13:43:43,848] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 13:43:43,890] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /matriz?tamanho=200                                                              286  147(51.40%) |  13375     620   30175   8900 |    0.48        0.25
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       286  147(51.40%) |  13375     620   30175   8900 |    0.48        0.25
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /matriz?tamanho=200                                                                  8900  23000  30000  30000  30000  30000  30000  30000  30000  30000  30000    286
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           8900  23000  30000  30000  30000  30000  30000  30000  30000  30000  30000    286
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+22                 GET /matriz?tamanho=200: RemoteDisconnected('Remote end closed connection without response')        
+78                 GET /matriz?tamanho=200: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6701): Read timed out. (read timeout=30)"))
+47                 GET /matriz?tamanho=200: HTTPError('502 Server Error: Bad Gateway for url: /matriz?tamanho=200')    
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/cpu-bound/vpa-a
+>>> cpu-bound | vpa-b | 13:43:48
+No resources found
+verticalpodautoscaler.autoscaling.k8s.io "cpu-bound-vpa" deleted from atividade5 namespace
+deployment.apps/cpu-bound unchanged
+service/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "cpu-bound" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/cpu-bound-vpa created
+[2026-12-08 13:45:52,014] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 13:45:52,015] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 13:45:52,015] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 13:45:52,015] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:45:52,015] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:45:52,016] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:47:52,410] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 6 users at 6.00 spawn rate
+[2026-12-08 13:47:52,410] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 6 users at a rate of 6.00 per second
+[2026-12-08 13:47:52,411] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 6} (6 total users)
+[2026-12-08 13:50:52,956] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 15 users at 15.00 spawn rate
+[2026-12-08 13:50:52,956] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 15 users at a rate of 15.00 per second
+[2026-12-08 13:50:52,957] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 15} (15 total users)
+[2026-12-08 13:53:52,612] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 2 users at 2.00 spawn rate
+[2026-12-08 13:53:52,613] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-08 13:53:58,629] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 2} (2 total users)
+[2026-12-08 13:55:52,028] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 13:55:52,044] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 13:55:52,087] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /matriz?tamanho=200                                                              938  146(15.57%) |   3537       7   20361   2500 |    1.56        0.24
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       938  146(15.57%) |   3537       7   20361   2500 |    1.56        0.24
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /matriz?tamanho=200                                                                  2500   3200   5600   6800   8100   8500  13000  15000  20000  20000  20000    938
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           2500   3200   5600   6800   8100   8500  13000  15000  20000  20000  20000    938
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+91                 GET /matriz?tamanho=200: RemoteDisconnected('Remote end closed connection without response')        
+55                 GET /matriz?tamanho=200: HTTPError('502 Server Error: Bad Gateway for url: /matriz?tamanho=200')    
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/cpu-bound/vpa-b
+>>> memory-bound | baseline | 13:55:55
+No resources found
+verticalpodautoscaler.autoscaling.k8s.io "cpu-bound-vpa" deleted from atividade5 namespace
+deployment.apps/memory-bound unchanged
+service/memory-bound unchanged
+deployment.apps/memory-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "memory-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+[2026-12-08 13:57:20,893] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 13:57:20,893] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 13:57:20,896] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 13:57:20,896] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 13:57:20,896] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 13:57:20,896] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 13:59:21,351] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 4 users at 4.00 spawn rate
+[2026-12-08 13:59:21,352] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 4 users at a rate of 4.00 per second
+[2026-12-08 13:59:21,352] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 4} (4 total users)
+[2026-12-08 14:02:20,934] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 8 users at 8.00 spawn rate
+[2026-12-08 14:02:20,934] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 8 users at a rate of 8.00 per second
+[2026-12-08 14:02:20,934] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 8} (8 total users)
+[2026-12-08 14:05:21,628] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:05:21,629] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:05:27,651] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:07:21,101] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 14:07:21,118] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 14:07:21,160] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /memory?size_mb=64&passes=3                                                      829  220(26.54%) |   1887      10   30104    640 |    1.38        0.37
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       829  220(26.54%) |   1887      10   30104    640 |    1.38        0.37
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /memory?size_mb=64&passes=3                                                           640   1000   1200   1300   2700   7300  22000  30000  30000  30000  30000    829
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            640   1000   1200   1300   2700   7300  22000  30000  30000  30000  30000    829
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+24                 GET /memory?size_mb=64&passes=3: RemoteDisconnected('Remote end closed connection without response')
+182                GET /memory?size_mb=64&passes=3: HTTPError('502 Server Error: Bad Gateway for url: /memory?size_mb=64&passes=3')
+14                 GET /memory?size_mb=64&passes=3: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6702): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/memory-bound/baseline
+>>> memory-bound | hpa-a | 14:07:26
+No resources found
+No resources found
+deployment.apps/memory-bound unchanged
+service/memory-bound unchanged
+deployment.apps/memory-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "memory-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+horizontalpodautoscaler.autoscaling/memory-bound-hpa created
+[2026-12-08 14:08:58,568] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 14:08:58,568] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 14:08:58,569] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 14:08:58,569] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:08:58,569] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:08:58,569] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:10:58,956] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 4 users at 4.00 spawn rate
+[2026-12-08 14:10:58,957] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 4 users at a rate of 4.00 per second
+[2026-12-08 14:10:58,958] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 4} (4 total users)
+[2026-12-08 14:13:59,533] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 8 users at 8.00 spawn rate
+[2026-12-08 14:13:59,533] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 8 users at a rate of 8.00 per second
+[2026-12-08 14:13:59,534] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 8} (8 total users)
+[2026-12-08 14:16:59,116] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:16:59,117] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:17:05,131] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:18:59,474] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 14:18:59,490] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 14:18:59,533] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /memory?size_mb=64&passes=3                                                     1489     0(0.00%) |    618     300    1496    560 |    2.48        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1489     0(0.00%) |    618     300    1496    560 |    2.48        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /memory?size_mb=64&passes=3                                                           560    630    720    780    960   1100   1200   1300   1496   1496   1496   1489
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            560    630    720    780    960   1100   1200   1300   1496   1496   1496   1489
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/memory-bound/hpa-a
+>>> memory-bound | hpa-b | 14:19:07
+horizontalpodautoscaler.autoscaling "memory-bound-hpa" deleted from atividade5 namespace
+No resources found
+deployment.apps/memory-bound configured
+service/memory-bound unchanged
+deployment.apps/memory-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "memory-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+horizontalpodautoscaler.autoscaling/memory-bound-hpa created
+[2026-12-08 14:20:39,388] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 14:20:39,388] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 14:20:39,389] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 14:20:39,389] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:20:39,389] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:20:39,389] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:22:39,808] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 4 users at 4.00 spawn rate
+[2026-12-08 14:22:39,808] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 4 users at a rate of 4.00 per second
+[2026-12-08 14:22:39,809] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 4} (4 total users)
+[2026-12-08 14:25:39,419] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 8 users at 8.00 spawn rate
+[2026-12-08 14:25:39,419] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 8 users at a rate of 8.00 per second
+[2026-12-08 14:25:39,420] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 8} (8 total users)
+[2026-12-08 14:28:40,035] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:28:40,035] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:28:46,060] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:30:39,436] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 14:30:39,452] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 14:30:39,495] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /memory?size_mb=64&passes=3                                                     1255     0(0.00%) |    934     309    2707    770 |    2.09        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1255     0(0.00%) |    934     309    2707    770 |    2.09        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /memory?size_mb=64&passes=3                                                           770   1100   1300   1400   1600   1900   2000   2100   2500   2700   2700   1255
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            770   1100   1300   1400   1600   1900   2000   2100   2500   2700   2700   1255
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/memory-bound/hpa-b
+>>> memory-bound | vpa-a | 14:30:43
+horizontalpodautoscaler.autoscaling "memory-bound-hpa" deleted from atividade5 namespace
+No resources found
+deployment.apps/memory-bound configured
+service/memory-bound unchanged
+deployment.apps/memory-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "memory-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/memory-bound-vpa created
+[2026-12-08 14:32:05,242] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 14:32:05,243] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 14:32:05,243] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 14:32:05,243] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:32:05,243] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:32:05,244] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:34:05,643] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 4 users at 4.00 spawn rate
+[2026-12-08 14:34:05,644] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 4 users at a rate of 4.00 per second
+[2026-12-08 14:34:05,645] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 4} (4 total users)
+[2026-12-08 14:37:06,234] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 8 users at 8.00 spawn rate
+[2026-12-08 14:37:06,235] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 8 users at a rate of 8.00 per second
+[2026-12-08 14:37:06,236] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 8} (8 total users)
+[2026-12-08 14:40:05,896] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:40:05,896] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:40:11,921] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:42:05,348] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 14:42:05,365] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 14:42:05,407] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /memory?size_mb=64&passes=3                                                      813  120(14.76%) |   1960      10   30031    760 |    1.36        0.20
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       813  120(14.76%) |   1960      10   30031    760 |    1.36        0.20
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /memory?size_mb=64&passes=3                                                           760   1000   1200   1400   7200   9200  11000  12000  30000  30000  30000    813
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            760   1000   1200   1400   7200   9200  11000  12000  30000  30000  30000    813
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+16                 GET /memory?size_mb=64&passes=3: RemoteDisconnected('Remote end closed connection without response')
+101                GET /memory?size_mb=64&passes=3: HTTPError('502 Server Error: Bad Gateway for url: /memory?size_mb=64&passes=3')
+3                  GET /memory?size_mb=64&passes=3: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6702): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/memory-bound/vpa-a
+>>> memory-bound | vpa-b | 14:42:08
+No resources found
+verticalpodautoscaler.autoscaling.k8s.io "memory-bound-vpa" deleted from atividade5 namespace
+deployment.apps/memory-bound unchanged
+service/memory-bound unchanged
+deployment.apps/memory-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "memory-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/memory-bound-vpa created
+[2026-12-08 14:43:29,269] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 14:43:29,270] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 14:43:29,279] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 14:43:29,279] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:43:29,280] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:43:29,280] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:45:29,644] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 4 users at 4.00 spawn rate
+[2026-12-08 14:45:29,644] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 4 users at a rate of 4.00 per second
+[2026-12-08 14:45:29,645] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 4} (4 total users)
+[2026-12-08 14:48:30,232] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 8 users at 8.00 spawn rate
+[2026-12-08 14:48:30,232] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 8 users at a rate of 8.00 per second
+[2026-12-08 14:48:30,233] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 8} (8 total users)
+[2026-12-08 14:51:29,888] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 1 users at 1.00 spawn rate
+[2026-12-08 14:51:29,888] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-08 14:51:35,914] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 1} (1 total users)
+[2026-12-08 14:53:29,356] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 14:53:29,372] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 14:53:29,415] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /memory?size_mb=64&passes=3                                                      779  261(33.50%) |   1987       8   30104    910 |    1.30        0.44
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       779  261(33.50%) |   1987       8   30104    910 |    1.30        0.44
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /memory?size_mb=64&passes=3                                                           910   1200   1500   1700   3200   7900  20000  30000  30000  30000  30000    779
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            910   1200   1500   1700   3200   7900  20000  30000  30000  30000  30000    779
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+223                GET /memory?size_mb=64&passes=3: HTTPError('502 Server Error: Bad Gateway for url: /memory?size_mb=64&passes=3')
+27                 GET /memory?size_mb=64&passes=3: RemoteDisconnected('Remote end closed connection without response')
+11                 GET /memory?size_mb=64&passes=3: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6702): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/memory-bound/vpa-b
+>>> io-bound | baseline | 14:53:33
+No resources found
+verticalpodautoscaler.autoscaling.k8s.io "memory-bound-vpa" deleted from atividade5 namespace
+deployment.apps/io-bound unchanged
+service/io-bound unchanged
+deployment.apps/io-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "io-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+[2026-12-08 14:54:51,475] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 14:54:51,475] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 14:54:51,475] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 14:54:51,476] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 14:54:51,476] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 14:54:51,476] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 14:56:51,861] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-12-08 14:56:51,862] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-12-08 14:56:51,877] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 20} (20 total users)
+[2026-12-08 14:59:51,560] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 50 users at 50.00 spawn rate
+[2026-12-08 14:59:51,560] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-08 14:59:51,562] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 50} (50 total users)
+[2026-12-08 15:02:52,207] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:02:52,208] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:03:00,247] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:04:51,710] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 15:04:51,726] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 15:04:51,768] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /io/simple                                                                      1132  779(68.82%) |  10623       7   30188   4000 |    1.89        1.30
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1132  779(68.82%) |  10623       7   30188   4000 |    1.89        1.30
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /io/simple                                                                           4000  11000  23000  30000  30000  30000  30000  30000  30000  30000  30000   1132
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           4000  11000  23000  30000  30000  30000  30000  30000  30000  30000  30000   1132
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+76                 GET /io/simple: RemoteDisconnected('Remote end closed connection without response')                 
+450                GET /io/simple: HTTPError('502 Server Error: Bad Gateway for url: /io/simple')                      
+253                GET /io/simple: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6703): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/io-bound/baseline
+>>> io-bound | hpa-a | 15:04:55
+No resources found
+No resources found
+deployment.apps/io-bound unchanged
+service/io-bound unchanged
+deployment.apps/io-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "io-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+horizontalpodautoscaler.autoscaling/io-bound-hpa created
+[2026-12-08 15:06:23,192] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 15:06:23,193] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 15:06:23,193] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 15:06:23,193] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:06:23,193] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:06:23,194] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:08:23,656] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-12-08 15:08:23,657] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-12-08 15:08:23,658] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 20} (20 total users)
+[2026-12-08 15:11:23,268] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 50 users at 50.00 spawn rate
+[2026-12-08 15:11:23,268] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-08 15:11:23,271] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 50} (50 total users)
+[2026-12-08 15:14:23,951] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:14:23,951] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:14:31,982] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:16:24,178] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 15:16:24,195] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 15:16:24,237] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /io/simple                                                                      1176  601(51.11%) |  10297       6   30105   4300 |    1.96        1.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1176  601(51.11%) |  10297       6   30105   4300 |    1.96        1.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /io/simple                                                                           4300   9800  19000  27000  30000  30000  30000  30000  30000  30000  30000   1176
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           4300   9800  19000  27000  30000  30000  30000  30000  30000  30000  30000   1176
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+102                GET /io/simple: RemoteDisconnected('Remote end closed connection without response')                 
+363                GET /io/simple: HTTPError('502 Server Error: Bad Gateway for url: /io/simple')                      
+136                GET /io/simple: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6703): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/io-bound/hpa-a
+>>> io-bound | hpa-b | 15:16:31
+horizontalpodautoscaler.autoscaling "io-bound-hpa" deleted from atividade5 namespace
+No resources found
+deployment.apps/io-bound configured
+service/io-bound unchanged
+deployment.apps/io-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "io-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "io-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+horizontalpodautoscaler.autoscaling/io-bound-hpa created
+[2026-12-08 15:17:59,527] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 15:17:59,528] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 15:17:59,528] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 15:17:59,528] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:17:59,528] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:17:59,529] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:19:59,960] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-12-08 15:19:59,960] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-12-08 15:19:59,962] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 20} (20 total users)
+[2026-12-08 15:22:59,631] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 50 users at 50.00 spawn rate
+[2026-12-08 15:22:59,631] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-08 15:22:59,634] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 50} (50 total users)
+[2026-12-08 15:26:00,309] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:26:00,309] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:26:08,331] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:27:59,736] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 15:27:59,753] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 15:27:59,796] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /io/simple                                                                      1218  637(52.30%) |  10152      10   30100   4800 |    2.03        1.06
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1218  637(52.30%) |  10152      10   30100   4800 |    2.03        1.06
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /io/simple                                                                           4800   9200  16000  26000  30000  30000  30000  30000  30000  30000  30000   1218
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           4800   9200  16000  26000  30000  30000  30000  30000  30000  30000  30000   1218
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+99                 GET /io/simple: RemoteDisconnected('Remote end closed connection without response')                 
+361                GET /io/simple: HTTPError('502 Server Error: Bad Gateway for url: /io/simple')                      
+177                GET /io/simple: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6703): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/io-bound/hpa-b
+>>> io-bound | vpa-a | 15:28:03
+horizontalpodautoscaler.autoscaling "io-bound-hpa" deleted from atividade5 namespace
+No resources found
+deployment.apps/io-bound configured
+service/io-bound unchanged
+deployment.apps/io-bound restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "io-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/io-bound-vpa created
+[2026-12-08 15:29:27,335] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 15:29:27,335] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 15:29:27,336] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 15:29:27,336] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:29:27,336] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:29:27,336] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:31:27,717] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-12-08 15:31:27,717] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-12-08 15:31:27,718] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 20} (20 total users)
+[2026-12-08 15:34:27,418] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 50 users at 50.00 spawn rate
+[2026-12-08 15:34:27,418] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-08 15:34:27,421] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 50} (50 total users)
+[2026-12-08 15:37:28,139] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:37:28,139] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:37:36,165] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:39:27,620] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 15:39:27,637] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 15:39:27,681] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /io/simple                                                                      1311  861(65.68%) |   9306       6   30104   3200 |    2.19        1.44
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1311  861(65.68%) |   9306       6   30104   3200 |    2.19        1.44
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /io/simple                                                                           3200   8000  15000  24000  30000  30000  30000  30000  30000  30000  30000   1311
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           3200   8000  15000  24000  30000  30000  30000  30000  30000  30000  30000   1311
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+79                 GET /io/simple: RemoteDisconnected('Remote end closed connection without response')                 
+534                GET /io/simple: HTTPError('502 Server Error: Bad Gateway for url: /io/simple')                      
+245                GET /io/simple: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6703): Read timed out. (read timeout=30)"))
+1                  GET /io/simple: ConnectTimeoutError(<HTTPConnection(host='150.165.85.77', port=6703) at 0x7b135c6f9be0>, 'Connection to 150.165.85.77 timed out. (connect timeout=30)')
+1                  GET /io/simple: ConnectTimeoutError(<HTTPConnection(host='150.165.85.77', port=6703) at 0x7b135decf080>, 'Connection to 150.165.85.77 timed out. (connect timeout=30)')
+1                  GET /io/simple: ConnectTimeoutError(<HTTPConnection(host='150.165.85.77', port=6703) at 0x7b135d4dde50>, 'Connection to 150.165.85.77 timed out. (connect timeout=30)')
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/io-bound/vpa-a
+>>> io-bound | vpa-b | 15:39:31
+No resources found
+verticalpodautoscaler.autoscaling.k8s.io "io-bound-vpa" deleted from atividade5 namespace
+deployment.apps/io-bound unchanged
+service/io-bound unchanged
+deployment.apps/io-bound restarted
+Waiting for deployment "io-bound" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/io-bound-vpa created
+[2026-12-08 15:40:59,338] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-08 15:40:59,339] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test starting.
+[2026-12-08 15:40:59,339] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape worker starting
+[2026-12-08 15:40:59,340] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:40:59,340] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:40:59,340] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:42:59,745] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-12-08 15:42:59,746] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-12-08 15:42:59,747] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 20} (20 total users)
+[2026-12-08 15:45:59,346] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 50 users at 50.00 spawn rate
+[2026-12-08 15:45:59,346] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-08 15:45:59,348] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 50} (50 total users)
+[2026-12-08 15:48:59,954] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test updating to 5 users at 5.00 spawn rate
+[2026-12-08 15:48:59,954] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Ramping to 5 users at a rate of 5.00 per second
+[2026-12-08 15:49:07,992] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: All users spawned: {"Usuario": 5} (5 total users)
+[2026-12-08 15:50:59,446] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.runners: Shape test stopping
+[2026-12-08 15:50:59,464] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shape test completed, shutting down
+[2026-12-08 15:50:59,506] marcos-IdeaPad-Slim-3-15ARP10/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /io/simple                                                                      1111  689(62.02%) |  11307       9   31120   4400 |    1.85        1.15
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1111  689(62.02%) |  11307       9   31120   4400 |    1.85        1.15
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /io/simple                                                                           4400  12000  27000  30000  30000  30000  30000  30000  30000  31000  31000   1111
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           4400  12000  27000  30000  30000  30000  30000  30000  30000  31000  31000   1111
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+353                GET /io/simple: HTTPError('502 Server Error: Bad Gateway for url: /io/simple')                      
+72                 GET /io/simple: RemoteDisconnected('Remote end closed connection without response')                 
+264                GET /io/simple: ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='150.165.85.77', port=6703): Read timed out. (read timeout=30)"))
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+>>> resultados em /home/marcos/projects/uf/poi/POI-Atividade-5-K8S/autoscaling/results/io-bound/vpa-b

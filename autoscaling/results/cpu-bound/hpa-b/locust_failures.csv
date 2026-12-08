@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/matriz?tamanho=200,RemoteDisconnected('Remote end closed connection without response'),78,2026-12-08T16:24:24Z,2026-12-08T16:30:03Z
+GET,/matriz?tamanho=200,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='150.165.85.77', port=6701): Read timed out. (read timeout=30)""))",8,2026-12-08T16:27:54Z,2026-12-08T16:27:57Z
+GET,/matriz?tamanho=200,HTTPError('502 Server Error: Bad Gateway for url: /matriz?tamanho=200'),27,2026-12-08T16:25:00Z,2026-12-08T16:29:36Z

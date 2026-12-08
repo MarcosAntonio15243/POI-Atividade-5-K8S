@@ -1,0 +1,57 @@
+Name:         memory-bound-vpa
+Namespace:    atividade5
+Labels:       <none>
+Annotations:  <none>
+API Version:  autoscaling.k8s.io/v1
+Kind:         VerticalPodAutoscaler
+Metadata:
+  Creation Timestamp:  2026-12-08T17:42:27Z
+  Generation:          1
+  Resource Version:    948529
+  UID:                 9e7dc4d8-8180-46c2-99ba-52e39383af7d
+Spec:
+  Resource Policy:
+    Container Policies:
+      Container Name:  *
+      Controlled Resources:
+        cpu
+        memory
+      Controlled Values:  RequestsOnly
+      Max Allowed:
+        Cpu:     500m
+        Memory:  512Mi
+      Min Allowed:
+        Cpu:     100m
+        Memory:  128Mi
+  Target Ref:
+    API Version:  apps/v1
+    Kind:         Deployment
+    Name:         memory-bound
+  Update Policy:
+    Min Replicas:  1
+    Update Mode:   Recreate
+Status:
+  Conditions:
+    Last Transition Time:  2026-12-08T17:43:02Z
+    Status:                True
+    Type:                  RecommendationProvided
+  Observed Generation:     1
+  Recommendation:
+    Container Recommendations:
+      Container Name:  memory-bound
+      Lower Bound:
+        Cpu:     100m
+        Memory:  296312815
+      Target:
+        Cpu:     100m
+        Memory:  512Mi
+      Uncapped Target:
+        Cpu:     25m
+        Memory:  764046746
+      Upper Bound:
+        Cpu:     500m
+        Memory:  512Mi
+Events:
+  Type    Reason      Age    From         Message
+  ----    ------      ----   ----         -------
+  Normal  EvictedPod  9m35s  vpa-updater  VPA Updater evicted Pod memory-bound-774f44d86f-m9wwf to apply resource recommendation.

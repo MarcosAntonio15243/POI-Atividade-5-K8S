@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/matriz?tamanho=200,RemoteDisconnected('Remote end closed connection without response'),91,2026-12-08T16:45:57Z,2026-12-08T16:55:00Z
+GET,/matriz?tamanho=200,HTTPError('502 Server Error: Bad Gateway for url: /matriz?tamanho=200'),55,2026-12-08T16:48:20Z,2026-12-08T16:55:17Z

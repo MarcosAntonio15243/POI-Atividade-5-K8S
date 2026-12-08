@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/io/simple,HTTPError('502 Server Error: Bad Gateway for url: /io/simple'),361,2026-12-08T18:18:34Z,2026-12-08T18:27:15Z
+GET,/io/simple,RemoteDisconnected('Remote end closed connection without response'),99,2026-12-08T18:18:32Z,2026-12-08T18:27:54Z
+GET,/io/simple,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='150.165.85.77', port=6703): Read timed out. (read timeout=30)""))",177,2026-12-08T18:20:40Z,2026-12-08T18:25:57Z

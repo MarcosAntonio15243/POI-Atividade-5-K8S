@@ -1,0 +1,133 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                   MESSAGE
+57m         Normal    ScalingReplicaSet              deployment/memory-bound                  Scaled up replica set memory-bound-774f44d86f from 0 to 1
+57m         Normal    Scheduled                      pod/memory-bound-774f44d86f-m9wwf        Successfully assigned atividade5/memory-bound-774f44d86f-m9wwf to minikube
+57m         Normal    SuccessfulCreate               replicaset/memory-bound-774f44d86f       Created pod: memory-bound-774f44d86f-m9wwf
+57m         Normal    Pulled                         pod/memory-bound-774f44d86f-m9wwf        Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+57m         Normal    Created                        pod/memory-bound-774f44d86f-m9wwf        Container created
+57m         Normal    Started                        pod/memory-bound-774f44d86f-m9wwf        Container started
+57m         Normal    SuccessfulDelete               replicaset/memory-bound-86f8f86b76       Deleted pod: memory-bound-86f8f86b76-qsmtl
+57m         Normal    Killing                        pod/memory-bound-86f8f86b76-qsmtl        Stopping container memory-bound
+57m         Normal    ScalingReplicaSet              deployment/memory-bound                  Scaled down replica set memory-bound-86f8f86b76 from 1 to 0
+55m         Normal    EvictedPod                     verticalpodautoscaler/memory-bound-vpa   VPA Updater evicted Pod memory-bound-774f44d86f-m9wwf to apply resource recommendation.
+55m         Normal    Killing                        pod/memory-bound-774f44d86f-m9wwf        Stopping container memory-bound
+55m         Normal    EvictedByVPA                   pod/memory-bound-774f44d86f-m9wwf        Pod was evicted by VPA Updater to apply resource recommendation.
+55m         Normal    Scheduled                      pod/memory-bound-774f44d86f-h9p5j        Successfully assigned atividade5/memory-bound-774f44d86f-h9p5j to minikube
+55m         Normal    SuccessfulCreate               replicaset/memory-bound-774f44d86f       Created pod: memory-bound-774f44d86f-h9p5j
+55m         Warning   Unhealthy                      pod/memory-bound-774f44d86f-m9wwf        Readiness probe failed: Get "http://10.244.0.51:8000/health": dial tcp 10.244.0.51:8000: connect: connection refused
+50m         Warning   Unhealthy                      pod/memory-bound-774f44d86f-h9p5j        Liveness probe failed: Get "http://10.244.0.52:8000/health": dial tcp 10.244.0.52:8000: connect: connection refused
+50m         Warning   Unhealthy                      pod/memory-bound-774f44d86f-h9p5j        Readiness probe failed: Get "http://10.244.0.52:8000/health": dial tcp 10.244.0.52:8000: connect: connection refused
+47m         Warning   BackOff                        pod/memory-bound-774f44d86f-h9p5j        Back-off restarting failed container memory-bound in pod memory-bound-774f44d86f-h9p5j_atividade5(555af9e8-a4cb-494e-8255-3677ebb769fe)
+47m         Normal    Pulled                         pod/memory-bound-774f44d86f-h9p5j        Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+47m         Normal    Created                        pod/memory-bound-774f44d86f-h9p5j        Container created
+47m         Normal    Started                        pod/memory-bound-774f44d86f-h9p5j        Container started
+45m         Normal    Scheduled                      pod/io-bound-6b5b9bbdb5-j745t            Successfully assigned atividade5/io-bound-6b5b9bbdb5-j745t to minikube
+45m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled up replica set io-bound-6b5b9bbdb5 from 0 to 1
+45m         Normal    SuccessfulCreate               replicaset/io-bound-6b5b9bbdb5           Created pod: io-bound-6b5b9bbdb5-j745t
+45m         Normal    Killing                        pod/io-bound-655765dd98-gqklt            Stopping container io-bound
+45m         Normal    SuccessfulDelete               replicaset/io-bound-655765dd98           Deleted pod: io-bound-655765dd98-gqklt
+45m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled down replica set io-bound-655765dd98 from 1 to 0
+45m         Warning   Unhealthy                      pod/io-bound-655765dd98-gqklt            Readiness probe failed: Get "http://10.244.0.5:8095/": dial tcp 10.244.0.5:8095: connect: connection refused
+44m         Warning   Unhealthy                      pod/io-bound-6b5b9bbdb5-j745t            Readiness probe failed: Get "http://10.244.0.53:8095/": read tcp 10.244.0.1:58814->10.244.0.53:8095: read: connection reset by peer
+42m         Warning   Unhealthy                      pod/io-bound-6b5b9bbdb5-j745t            Liveness probe failed: Get "http://10.244.0.53:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+42m         Warning   Unhealthy                      pod/io-bound-6b5b9bbdb5-j745t            Readiness probe failed: Get "http://10.244.0.53:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+42m         Warning   Unhealthy                      pod/io-bound-6b5b9bbdb5-j745t            Readiness probe failed: Get "http://10.244.0.53:8095/": dial tcp 10.244.0.53:8095: connect: connection refused
+40m         Normal    Started                        pod/io-bound-6b5b9bbdb5-j745t            Container started
+39m         Normal    Killing                        pod/io-bound-6b5b9bbdb5-j745t            Container io-bound failed liveness probe, will be restarted
+38m         Warning   BackOff                        pod/io-bound-6b5b9bbdb5-j745t            Back-off restarting failed container io-bound in pod io-bound-6b5b9bbdb5-j745t_atividade5(1d32d4b7-3a63-4bf7-85a1-0dc2b2260618)
+38m         Normal    Created                        pod/io-bound-6b5b9bbdb5-j745t            Container created
+34m         Normal    Pulled                         pod/io-bound-6b5b9bbdb5-j745t            Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+34m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled up replica set io-bound-fcd9cb586 from 0 to 1
+34m         Normal    SuccessfulCreate               replicaset/io-bound-fcd9cb586            Created pod: io-bound-fcd9cb586-4bpkk
+34m         Normal    Scheduled                      pod/io-bound-fcd9cb586-4bpkk             Successfully assigned atividade5/io-bound-fcd9cb586-4bpkk to minikube
+34m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled down replica set io-bound-6b5b9bbdb5 from 1 to 0
+34m         Normal    SuccessfulDelete               replicaset/io-bound-6b5b9bbdb5           Deleted pod: io-bound-6b5b9bbdb5-j745t
+33m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/io-bound-hpa     invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+33m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-bound-hpa     failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+31m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/io-bound-hpa     invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+30m         Warning   Unhealthy                      pod/io-bound-fcd9cb586-4bpkk             Liveness probe failed: Get "http://10.244.0.54:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+30m         Warning   Unhealthy                      pod/io-bound-fcd9cb586-4bpkk             Readiness probe failed: Get "http://10.244.0.54:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+30m         Warning   Unhealthy                      pod/io-bound-fcd9cb586-4bpkk             Readiness probe failed: Get "http://10.244.0.54:8095/": dial tcp 10.244.0.54:8095: connect: connection refused
+29m         Normal    Started                        pod/io-bound-fcd9cb586-4bpkk             Container started
+29m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-bound-hpa     New size: 2; reason: cpu resource utilization (percentage of request) above target
+29m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled up replica set io-bound-fcd9cb586 from 1 to 2
+29m         Normal    SuccessfulCreate               replicaset/io-bound-fcd9cb586            Created pod: io-bound-fcd9cb586-xc9lh
+29m         Normal    Scheduled                      pod/io-bound-fcd9cb586-xc9lh             Successfully assigned atividade5/io-bound-fcd9cb586-xc9lh to minikube
+28m         Normal    Killing                        pod/io-bound-fcd9cb586-4bpkk             Container io-bound failed liveness probe, will be restarted
+28m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-bound-hpa     failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+27m         Warning   BackOff                        pod/io-bound-fcd9cb586-4bpkk             Back-off restarting failed container io-bound in pod io-bound-fcd9cb586-4bpkk_atividade5(ab164afe-d772-4318-80c2-a5a7116e9174)
+27m         Normal    Created                        pod/io-bound-fcd9cb586-4bpkk             Container created
+26m         Warning   Unhealthy                      pod/io-bound-fcd9cb586-xc9lh             Readiness probe failed: Get "http://10.244.0.55:8095/": dial tcp 10.244.0.55:8095: connect: connection refused
+25m         Warning   Unhealthy                      pod/io-bound-fcd9cb586-xc9lh             Liveness probe failed: Get "http://10.244.0.55:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+24m         Normal    Pulled                         pod/io-bound-fcd9cb586-xc9lh             Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+24m         Normal    Created                        pod/io-bound-fcd9cb586-xc9lh             Container created
+24m         Normal    Started                        pod/io-bound-fcd9cb586-xc9lh             Container started
+23m         Normal    Pulled                         pod/io-bound-fcd9cb586-4bpkk             Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+23m         Warning   Unhealthy                      pod/io-bound-fcd9cb586-xc9lh             Readiness probe failed: Get "http://10.244.0.55:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+23m         Normal    Killing                        pod/io-bound-fcd9cb586-xc9lh             Container io-bound failed liveness probe, will be restarted
+23m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-bound-hpa     New size: 3; reason: cpu resource utilization (percentage of request) above target
+23m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled up replica set io-bound-fcd9cb586 from 2 to 3
+23m         Normal    SuccessfulCreate               replicaset/io-bound-fcd9cb586            Created pod: io-bound-fcd9cb586-k7qph
+23m         Normal    Scheduled                      pod/io-bound-fcd9cb586-k7qph             Successfully assigned atividade5/io-bound-fcd9cb586-k7qph to minikube
+23m         Normal    Pulled                         pod/io-bound-fcd9cb586-k7qph             Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+23m         Normal    Created                        pod/io-bound-fcd9cb586-k7qph             Container created
+23m         Normal    Started                        pod/io-bound-fcd9cb586-k7qph             Container started
+22m         Normal    Killing                        pod/io-bound-fcd9cb586-k7qph             Stopping container io-bound
+22m         Normal    SuccessfulDelete               replicaset/io-bound-fcd9cb586            Deleted pod: io-bound-fcd9cb586-k7qph
+22m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled down replica set io-bound-fcd9cb586 from 3 to 1
+22m         Normal    SuccessfulDelete               replicaset/io-bound-fcd9cb586            Deleted pod: io-bound-fcd9cb586-xc9lh
+22m         Normal    Scheduled                      pod/io-bound-5f6556887-2fhhq             Successfully assigned atividade5/io-bound-5f6556887-2fhhq to minikube
+22m         Normal    SuccessfulCreate               replicaset/io-bound-5f6556887            Created pod: io-bound-5f6556887-2fhhq
+22m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled up replica set io-bound-5f6556887 from 0 to 1
+22m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled down replica set io-bound-fcd9cb586 from 1 to 0
+22m         Normal    SuccessfulDelete               replicaset/io-bound-fcd9cb586            Deleted pod: io-bound-fcd9cb586-4bpkk
+22m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-bound-hpa     failed to get memory usage: did not receive metrics for targeted pods (pods might be unready)
+22m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/io-bound-hpa     invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+19m         Warning   Unhealthy                      pod/io-bound-5f6556887-2fhhq             Readiness probe failed: Get "http://10.244.0.57:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+19m         Warning   Unhealthy                      pod/io-bound-5f6556887-2fhhq             Readiness probe failed: Get "http://10.244.0.57:8095/": read tcp 10.244.0.1:40900->10.244.0.57:8095: read: connection reset by peer
+19m         Warning   Unhealthy                      pod/io-bound-5f6556887-2fhhq             Liveness probe failed: Get "http://10.244.0.57:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+17m         Normal    Started                        pod/io-bound-5f6556887-2fhhq             Container started
+17m         Normal    Killing                        pod/io-bound-5f6556887-2fhhq             Container io-bound failed liveness probe, will be restarted
+17m         Normal    SuccessfulCreate               replicaset/io-bound-5f6556887            Created pod: io-bound-5f6556887-48cdx
+17m         Normal    Scheduled                      pod/io-bound-5f6556887-48cdx             Successfully assigned atividade5/io-bound-5f6556887-48cdx to minikube
+17m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled up replica set io-bound-5f6556887 from 1 to 2
+17m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-bound-hpa     New size: 2; reason: cpu resource utilization (percentage of request) above target
+15m         Warning   BackOff                        pod/io-bound-5f6556887-2fhhq             Back-off restarting failed container io-bound in pod io-bound-5f6556887-2fhhq_atividade5(c9fd0fa1-04cd-4872-bd9b-240d7d0049ee)
+15m         Normal    Created                        pod/io-bound-5f6556887-2fhhq             Container created
+14m         Warning   Unhealthy                      pod/io-bound-5f6556887-48cdx             Readiness probe failed: Get "http://10.244.0.58:8095/": dial tcp 10.244.0.58:8095: connect: connection refused
+13m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-bound-hpa     failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+13m         Warning   Unhealthy                      pod/io-bound-5f6556887-48cdx             Liveness probe failed: Get "http://10.244.0.58:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13m         Warning   Unhealthy                      pod/io-bound-5f6556887-48cdx             Readiness probe failed: Get "http://10.244.0.58:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+12m         Normal    Pulled                         pod/io-bound-5f6556887-48cdx             Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+12m         Normal    Created                        pod/io-bound-5f6556887-48cdx             Container created
+12m         Normal    Started                        pod/io-bound-5f6556887-48cdx             Container started
+12m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-bound-hpa     failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+11m         Normal    Pulled                         pod/io-bound-5f6556887-2fhhq             Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+11m         Normal    Killing                        pod/io-bound-5f6556887-48cdx             Container io-bound failed liveness probe, will be restarted
+11m         Warning   BackOff                        pod/io-bound-5f6556887-48cdx             Back-off restarting failed container io-bound in pod io-bound-5f6556887-48cdx_atividade5(ac16dcb1-ee79-410a-aa97-b7eee7e3eb9f)
+11m         Normal    SuccessfulDelete               replicaset/io-bound-5f6556887            Deleted pod: io-bound-5f6556887-48cdx
+11m         Normal    ScalingReplicaSet              deployment/io-bound                      Scaled down replica set io-bound-5f6556887 from 2 to 1
+11m         Normal    Scheduled                      pod/io-bound-744d96c5c4-t8h7k            Successfully assigned atividade5/io-bound-744d96c5c4-t8h7k to minikube
+11m         Normal    SuccessfulCreate               replicaset/io-bound-744d96c5c4           Created pod: io-bound-744d96c5c4-t8h7k
+11m         Normal    ScalingReplicaSet              deployment/io-bound                      (combined from similar events): Scaled down replica set io-bound-5f6556887 from 1 to 0
+11m         Normal    SuccessfulDelete               replicaset/io-bound-5f6556887            Deleted pod: io-bound-5f6556887-2fhhq
+9m40s       Normal    Killing                        pod/io-bound-744d96c5c4-t8h7k            Container io-bound failed liveness probe, will be restarted
+9m40s       Warning   Unhealthy                      pod/io-bound-744d96c5c4-t8h7k            Liveness probe failed: Get "http://10.244.0.59:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+9m38s       Normal    Pulled                         pod/io-bound-744d96c5c4-t8h7k            Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+9m37s       Warning   Unhealthy                      pod/io-bound-744d96c5c4-t8h7k            Readiness probe failed: Get "http://10.244.0.59:8095/": dial tcp 10.244.0.59:8095: connect: connection refused
+9m36s       Normal    Created                        pod/io-bound-744d96c5c4-t8h7k            Container created
+9m36s       Normal    Started                        pod/io-bound-744d96c5c4-t8h7k            Container started
+9m35s       Normal    EvictedPod                     verticalpodautoscaler/io-bound-vpa       VPA Updater evicted Pod io-bound-744d96c5c4-t8h7k to apply resource recommendation.
+9m35s       Normal    SuccessfulCreate               replicaset/io-bound-744d96c5c4           Created pod: io-bound-744d96c5c4-tjjpn
+9m35s       Normal    EvictedByVPA                   pod/io-bound-744d96c5c4-t8h7k            Pod was evicted by VPA Updater to apply resource recommendation.
+9m35s       Normal    Killing                        pod/io-bound-744d96c5c4-t8h7k            Stopping container io-bound
+9m34s       Normal    Scheduled                      pod/io-bound-744d96c5c4-tjjpn            Successfully assigned atividade5/io-bound-744d96c5c4-tjjpn to minikube
+9m14s       Warning   Unhealthy                      pod/io-bound-744d96c5c4-t8h7k            Readiness probe failed: Get "http://10.244.0.59:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+9m4s        Warning   Unhealthy                      pod/io-bound-744d96c5c4-t8h7k            Readiness probe failed: Get "http://10.244.0.59:8095/": read tcp 10.244.0.1:59278->10.244.0.59:8095: read: connection reset by peer
+6m54s       Warning   Unhealthy                      pod/io-bound-744d96c5c4-tjjpn            Readiness probe failed: Get "http://10.244.0.60:8095/": dial tcp 10.244.0.60:8095: connect: connection refused
+6m28s       Warning   Unhealthy                      pod/io-bound-744d96c5c4-tjjpn            Readiness probe failed: Get "http://10.244.0.60:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+6m23s       Warning   Unhealthy                      pod/io-bound-744d96c5c4-tjjpn            Liveness probe failed: Get "http://10.244.0.60:8095/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+5m13s       Normal    Started                        pod/io-bound-744d96c5c4-tjjpn            Container started
+4m33s       Normal    Killing                        pod/io-bound-744d96c5c4-tjjpn            Container io-bound failed liveness probe, will be restarted
+3m12s       Warning   BackOff                        pod/io-bound-744d96c5c4-tjjpn            Back-off restarting failed container io-bound in pod io-bound-744d96c5c4-tjjpn_atividade5(29c57ded-09e0-464e-b4fd-ec9d6a0fdb08)
+3m2s        Normal    Pulled                         pod/io-bound-744d96c5c4-tjjpn            Container image "io-bound:1.0" already present on machine and can be accessed by the pod
+3m1s        Normal    Created                        pod/io-bound-744d96c5c4-tjjpn            Container created

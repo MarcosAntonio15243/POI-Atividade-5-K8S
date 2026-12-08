@@ -1,0 +1,56 @@
+Name:         io-bound-vpa
+Namespace:    atividade5
+Labels:       <none>
+Annotations:  <none>
+API Version:  autoscaling.k8s.io/v1
+Kind:         VerticalPodAutoscaler
+Metadata:
+  Creation Timestamp:  2026-12-08T18:28:25Z
+  Generation:          1
+  Resource Version:    951704
+  UID:                 fb7e0b22-44d0-4fde-9d12-b4364946db00
+Spec:
+  Resource Policy:
+    Container Policies:
+      Container Name:  *
+      Controlled Resources:
+        cpu
+        memory
+      Max Allowed:
+        Cpu:     2
+        Memory:  1Gi
+      Min Allowed:
+        Cpu:     50m
+        Memory:  128Mi
+  Target Ref:
+    API Version:  apps/v1
+    Kind:         Deployment
+    Name:         io-bound
+  Update Policy:
+    Min Replicas:  1
+    Update Mode:   Recreate
+Status:
+  Conditions:
+    Last Transition Time:  2026-12-08T18:29:02Z
+    Status:                True
+    Type:                  RecommendationProvided
+  Observed Generation:     1
+  Recommendation:
+    Container Recommendations:
+      Container Name:  io-bound
+      Lower Bound:
+        Cpu:     50m
+        Memory:  250Mi
+      Target:
+        Cpu:     50m
+        Memory:  250Mi
+      Uncapped Target:
+        Cpu:     25m
+        Memory:  250Mi
+      Upper Bound:
+        Cpu:     50m
+        Memory:  250Mi
+Events:
+  Type    Reason      Age    From         Message
+  ----    ------      ----   ----         -------
+  Normal  EvictedPod  9m34s  vpa-updater  VPA Updater evicted Pod io-bound-744d96c5c4-t8h7k to apply resource recommendation.
