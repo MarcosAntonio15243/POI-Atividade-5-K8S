@@ -11,11 +11,12 @@ kubectl -n kube-system rollout status deploy/metrics-server --timeout=180s
 
 echo ">>> VPA"
 if ! kubectl get crd verticalpodautoscalers.autoscaling.k8s.io >/dev/null 2>&1; then
-  TAG=$(git ls-remote --tags --refs https://github.com/kubernetes/autoscaler.git 'vertical-pod-autoscaler-*' \
+  # só as tags de versão do VPA (vertical-pod-autoscaler-1.x.y), não as do chart Helm
+  TAG=$(git ls-remote --tags --refs https://github.com/kubernetes/autoscaler.git 'vertical-pod-autoscaler-[0-9]*' \
     | sed 's#.*/##' | sort -V | tail -1)
   echo "Versão: $TAG"
   rm -rf ~/autoscaler
-  git clone -q --depth 1 --branch "$TAG" https://github.com/kubernetes/autoscaler.git ~/autoscaler
+  git -c advice.detachedHead=false clone -q --depth 1 --branch "$TAG" https://github.com/kubernetes/autoscaler.git ~/autoscaler
   (cd ~/autoscaler/vertical-pod-autoscaler && ./hack/vpa-up.sh)
 fi
 for D in vpa-recommender vpa-updater vpa-admission-controller; do
