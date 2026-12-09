@@ -1,0 +1,173 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                  MESSAGE
+47m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-788487459c from 1 to 2
+47m         Normal    SuccessfulCreate               replicaset/cpu-bound-788487459c         Created pod: cpu-bound-788487459c-52hwc
+47m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-8c4d675fb from 0 to 1
+47m         Normal    Scheduled                      pod/cpu-bound-788487459c-52hwc          Successfully assigned atividade5/cpu-bound-788487459c-52hwc to minikube
+47m         Normal    Scheduled                      pod/cpu-bound-8c4d675fb-wjdq4           Successfully assigned atividade5/cpu-bound-8c4d675fb-wjdq4 to minikube
+47m         Normal    SuccessfulCreate               replicaset/cpu-bound-8c4d675fb          Created pod: cpu-bound-8c4d675fb-wjdq4
+47m         Normal    Pulled                         pod/cpu-bound-788487459c-52hwc          Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+47m         Normal    Created                        pod/cpu-bound-788487459c-52hwc          Container created
+47m         Normal    Started                        pod/cpu-bound-788487459c-52hwc          Container started
+47m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-788487459c from 2 to 1
+47m         Normal    SuccessfulCreate               replicaset/cpu-bound-8c4d675fb          Created pod: cpu-bound-8c4d675fb-7kdpw
+47m         Normal    Killing                        pod/cpu-bound-788487459c-52hwc          Stopping container cpu-bound
+47m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-8c4d675fb from 1 to 2
+47m         Normal    SuccessfulDelete               replicaset/cpu-bound-788487459c         Deleted pod: cpu-bound-788487459c-52hwc
+47m         Normal    Scheduled                      pod/cpu-bound-8c4d675fb-7kdpw           Successfully assigned atividade5/cpu-bound-8c4d675fb-7kdpw to minikube
+46m         Normal    SuccessfulDelete               replicaset/cpu-bound-788487459c         Deleted pod: cpu-bound-788487459c-f2w4k
+46m         Normal    Killing                        pod/cpu-bound-788487459c-f2w4k          Stopping container cpu-bound
+46m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-788487459c from 1 to 0
+41m         Warning   Unhealthy                      pod/cpu-bound-8c4d675fb-wjdq4           Readiness probe failed: Get "http://10.244.0.22:8000/matriz?tamanho=2": dial tcp 10.244.0.22:8000: connect: connection refused
+40m         Warning   Unhealthy                      pod/cpu-bound-8c4d675fb-7kdpw           Liveness probe failed: Get "http://10.244.0.23:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+40m         Warning   Unhealthy                      pod/cpu-bound-8c4d675fb-wjdq4           Liveness probe failed: Get "http://10.244.0.22:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+38m         Normal    Killing                        pod/cpu-bound-8c4d675fb-7kdpw           Container cpu-bound failed liveness probe, will be restarted
+38m         Normal    Pulled                         pod/cpu-bound-8c4d675fb-7kdpw           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+38m         Normal    Created                        pod/cpu-bound-8c4d675fb-7kdpw           Container created
+38m         Normal    Started                        pod/cpu-bound-8c4d675fb-7kdpw           Container started
+38m         Warning   Unhealthy                      pod/cpu-bound-8c4d675fb-wjdq4           Readiness probe failed: Get "http://10.244.0.22:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+38m         Normal    Killing                        pod/cpu-bound-8c4d675fb-wjdq4           Container cpu-bound failed liveness probe, will be restarted
+37m         Warning   Unhealthy                      pod/cpu-bound-8c4d675fb-7kdpw           Readiness probe failed: Get "http://10.244.0.23:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+36m         Normal    Pulled                         pod/cpu-bound-8c4d675fb-wjdq4           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+36m         Normal    Created                        pod/cpu-bound-8c4d675fb-wjdq4           Container created
+36m         Normal    Started                        pod/cpu-bound-8c4d675fb-wjdq4           Container started
+35m         Normal    SuccessfulCreate               replicaset/cpu-bound-d89cf79d9          Created pod: cpu-bound-d89cf79d9-kd2mh
+35m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-d89cf79d9 from 0 to 1
+35m         Normal    Scheduled                      pod/cpu-bound-d89cf79d9-kd2mh           Successfully assigned atividade5/cpu-bound-d89cf79d9-kd2mh to minikube
+35m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-8c4d675fb from 2 to 1
+35m         Normal    SuccessfulDelete               replicaset/cpu-bound-8c4d675fb          Deleted pod: cpu-bound-8c4d675fb-wjdq4
+35m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-d89cf79d9 from 1 to 2
+35m         Normal    SuccessfulCreate               replicaset/cpu-bound-d89cf79d9          Created pod: cpu-bound-d89cf79d9-bmdlh
+35m         Normal    Scheduled                      pod/cpu-bound-d89cf79d9-bmdlh           Successfully assigned atividade5/cpu-bound-d89cf79d9-bmdlh to minikube
+35m         Normal    SuccessfulDelete               replicaset/cpu-bound-8c4d675fb          Deleted pod: cpu-bound-8c4d675fb-7kdpw
+35m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-8c4d675fb from 1 to 0
+35m         Normal    Killing                        pod/cpu-bound-8c4d675fb-7kdpw           Stopping container cpu-bound
+35m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/cpu-bound-hpa   failed to get memory usage: did not receive metrics for targeted pods (pods might be unready)
+35m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/cpu-bound-hpa   invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+33m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/cpu-bound-hpa   invalid metrics (1 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+33m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/cpu-bound-hpa   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+31m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-bound-hpa   New size: 3; reason: cpu resource utilization (percentage of request) above target
+31m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-d89cf79d9 from 2 to 3
+31m         Normal    Scheduled                      pod/cpu-bound-d89cf79d9-7788m           Successfully assigned atividade5/cpu-bound-d89cf79d9-7788m to minikube
+31m         Normal    SuccessfulCreate               replicaset/cpu-bound-d89cf79d9          Created pod: cpu-bound-d89cf79d9-7788m
+31m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-kd2mh           Readiness probe failed: Get "http://10.244.0.24:8000/matriz?tamanho=2": read tcp 10.244.0.1:52840->10.244.0.24:8000: read: connection reset by peer
+28m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-7788m           Readiness probe failed: Get "http://10.244.0.26:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+28m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-7788m           Readiness probe failed: Get "http://10.244.0.26:8000/matriz?tamanho=2": dial tcp 10.244.0.26:8000: connect: connection refused
+28m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-bmdlh           Readiness probe failed: Get "http://10.244.0.25:8000/matriz?tamanho=2": dial tcp 10.244.0.25:8000: connect: connection refused
+28m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-kd2mh           Readiness probe failed: Get "http://10.244.0.24:8000/matriz?tamanho=2": dial tcp 10.244.0.24:8000: connect: connection refused
+27m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-bmdlh           Readiness probe failed: Get "http://10.244.0.25:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+27m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-kd2mh           Liveness probe failed: Get "http://10.244.0.24:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+26m         Normal    Started                        pod/cpu-bound-d89cf79d9-7788m           Container started
+26m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-kd2mh           Readiness probe failed: Get "http://10.244.0.24:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+26m         Normal    Killing                        pod/cpu-bound-d89cf79d9-bmdlh           Container cpu-bound failed liveness probe, will be restarted
+26m         Normal    Pulled                         pod/cpu-bound-d89cf79d9-bmdlh           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+26m         Normal    Created                        pod/cpu-bound-d89cf79d9-bmdlh           Container created
+26m         Normal    Started                        pod/cpu-bound-d89cf79d9-bmdlh           Container started
+26m         Normal    Killing                        pod/cpu-bound-d89cf79d9-kd2mh           Container cpu-bound failed liveness probe, will be restarted
+26m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-7788m           Liveness probe failed: Get "http://10.244.0.26:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+25m         Normal    Killing                        pod/cpu-bound-d89cf79d9-7788m           Container cpu-bound failed liveness probe, will be restarted
+25m         Normal    Pulled                         pod/cpu-bound-d89cf79d9-kd2mh           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+25m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-bound-hpa   New size: 4; reason: cpu resource utilization (percentage of request) above target
+25m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-d89cf79d9 from 3 to 4
+25m         Normal    SuccessfulCreate               replicaset/cpu-bound-d89cf79d9          Created pod: cpu-bound-d89cf79d9-768s6
+25m         Normal    Scheduled                      pod/cpu-bound-d89cf79d9-768s6           Successfully assigned atividade5/cpu-bound-d89cf79d9-768s6 to minikube
+25m         Warning   Unhealthy                      pod/cpu-bound-d89cf79d9-bmdlh           Liveness probe failed: Get "http://10.244.0.25:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+25m         Normal    Started                        pod/cpu-bound-d89cf79d9-kd2mh           Container started
+25m         Normal    Created                        pod/cpu-bound-d89cf79d9-kd2mh           Container created
+25m         Normal    Pulled                         pod/cpu-bound-d89cf79d9-768s6           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+25m         Normal    Created                        pod/cpu-bound-d89cf79d9-768s6           Container created
+25m         Normal    Started                        pod/cpu-bound-d89cf79d9-768s6           Container started
+24m         Normal    Pulled                         pod/cpu-bound-d89cf79d9-7788m           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+24m         Normal    Created                        pod/cpu-bound-d89cf79d9-7788m           Container created
+23m         Normal    SuccessfulDelete               replicaset/cpu-bound-d89cf79d9          Deleted pod: cpu-bound-d89cf79d9-7788m
+23m         Normal    Killing                        pod/cpu-bound-d89cf79d9-kd2mh           Stopping container cpu-bound
+23m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-d89cf79d9 from 4 to 2
+23m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-84cd95759b from 0 to 1
+23m         Normal    SuccessfulDelete               replicaset/cpu-bound-d89cf79d9          Deleted pod: cpu-bound-d89cf79d9-kd2mh
+23m         Normal    SuccessfulCreate               replicaset/cpu-bound-84cd95759b         Created pod: cpu-bound-84cd95759b-t9tlh
+23m         Normal    Scheduled                      pod/cpu-bound-84cd95759b-t9tlh          Successfully assigned atividade5/cpu-bound-84cd95759b-t9tlh to minikube
+23m         Normal    Pulled                         pod/cpu-bound-84cd95759b-t9tlh          Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+23m         Normal    Created                        pod/cpu-bound-84cd95759b-t9tlh          Container created
+23m         Normal    Started                        pod/cpu-bound-84cd95759b-t9tlh          Container started
+23m         Normal    SuccessfulDelete               replicaset/cpu-bound-d89cf79d9          Deleted pod: cpu-bound-d89cf79d9-768s6
+23m         Normal    Scheduled                      pod/cpu-bound-84cd95759b-2bp2f          Successfully assigned atividade5/cpu-bound-84cd95759b-2bp2f to minikube
+23m         Normal    Killing                        pod/cpu-bound-d89cf79d9-768s6           Stopping container cpu-bound
+23m         Normal    SuccessfulCreate               replicaset/cpu-bound-84cd95759b         Created pod: cpu-bound-84cd95759b-2bp2f
+23m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-d89cf79d9 from 2 to 1
+23m         Normal    Pulled                         pod/cpu-bound-84cd95759b-2bp2f          Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+23m         Normal    Created                        pod/cpu-bound-84cd95759b-2bp2f          Container created
+23m         Normal    Started                        pod/cpu-bound-84cd95759b-2bp2f          Container started
+23m         Normal    ScalingReplicaSet              deployment/cpu-bound                    (combined from similar events): Scaled down replica set cpu-bound-d89cf79d9 from 1 to 0
+23m         Normal    SuccessfulDelete               replicaset/cpu-bound-d89cf79d9          Deleted pod: cpu-bound-d89cf79d9-bmdlh
+23m         Normal    Killing                        pod/cpu-bound-d89cf79d9-bmdlh           Stopping container cpu-bound
+21m         Normal    Killing                        pod/cpu-bound-84cd95759b-t9tlh          Stopping container cpu-bound
+21m         Normal    EvictedByVPA                   pod/cpu-bound-84cd95759b-t9tlh          Pod was evicted by VPA Updater to apply resource recommendation.
+21m         Normal    EvictedPod                     verticalpodautoscaler/cpu-bound-vpa     VPA Updater evicted Pod cpu-bound-84cd95759b-t9tlh to apply resource recommendation.
+21m         Normal    SuccessfulCreate               replicaset/cpu-bound-84cd95759b         Created pod: cpu-bound-84cd95759b-lwnbt
+21m         Normal    Scheduled                      pod/cpu-bound-84cd95759b-lwnbt          Successfully assigned atividade5/cpu-bound-84cd95759b-lwnbt to minikube
+21m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-t9tlh          Readiness probe failed: Get "http://10.244.0.28:8000/matriz?tamanho=2": dial tcp 10.244.0.28:8000: connect: connection refused
+20m         Normal    EvictedPod                     verticalpodautoscaler/cpu-bound-vpa     VPA Updater evicted Pod cpu-bound-84cd95759b-2bp2f to apply resource recommendation.
+20m         Normal    EvictedByVPA                   pod/cpu-bound-84cd95759b-2bp2f          Pod was evicted by VPA Updater to apply resource recommendation.
+20m         Normal    Killing                        pod/cpu-bound-84cd95759b-2bp2f          Stopping container cpu-bound
+20m         Normal    Scheduled                      pod/cpu-bound-84cd95759b-zvzt7          Successfully assigned atividade5/cpu-bound-84cd95759b-zvzt7 to minikube
+20m         Normal    SuccessfulCreate               replicaset/cpu-bound-84cd95759b         Created pod: cpu-bound-84cd95759b-zvzt7
+20m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-2bp2f          Readiness probe failed: Get "http://10.244.0.29:8000/matriz?tamanho=2": dial tcp 10.244.0.29:8000: connect: connection refused
+18m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-lwnbt          Readiness probe failed: Get "http://10.244.0.30:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+17m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-lwnbt          Liveness probe failed: Get "http://10.244.0.30:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+17m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-zvzt7          Liveness probe failed: Get "http://10.244.0.31:8000/matriz?tamanho=2": dial tcp 10.244.0.31:8000: connect: connection refused
+17m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-zvzt7          Liveness probe failed: Get "http://10.244.0.31:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+17m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-zvzt7          Readiness probe failed: Get "http://10.244.0.31:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+15m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-lwnbt          Readiness probe failed: Get "http://10.244.0.30:8000/matriz?tamanho=2": dial tcp 10.244.0.30:8000: connect: connection refused
+15m         Warning   Unhealthy                      pod/cpu-bound-84cd95759b-zvzt7          Readiness probe failed: Get "http://10.244.0.31:8000/matriz?tamanho=2": dial tcp 10.244.0.31:8000: connect: connection refused
+14m         Normal    Started                        pod/cpu-bound-84cd95759b-lwnbt          Container started
+14m         Normal    Started                        pod/cpu-bound-84cd95759b-zvzt7          Container started
+13m         Normal    Killing                        pod/cpu-bound-84cd95759b-lwnbt          Container cpu-bound failed liveness probe, will be restarted
+13m         Normal    Killing                        pod/cpu-bound-84cd95759b-zvzt7          Container cpu-bound failed liveness probe, will be restarted
+13m         Normal    Pulled                         pod/cpu-bound-84cd95759b-lwnbt          Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+13m         Normal    Created                        pod/cpu-bound-84cd95759b-lwnbt          Container created
+12m         Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5          Created pod: cpu-bound-679b7f6c5-z9dgq
+12m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-679b7f6c5 from 0 to 1
+11m         Normal    Scheduled                      pod/cpu-bound-679b7f6c5-z9dgq           Successfully assigned atividade5/cpu-bound-679b7f6c5-z9dgq to minikube
+11m         Normal    Pulled                         pod/cpu-bound-679b7f6c5-z9dgq           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+11m         Normal    Created                        pod/cpu-bound-679b7f6c5-z9dgq           Container created
+11m         Normal    Started                        pod/cpu-bound-679b7f6c5-z9dgq           Container started
+11m         Normal    Created                        pod/cpu-bound-84cd95759b-zvzt7          Container created
+11m         Normal    Pulled                         pod/cpu-bound-84cd95759b-zvzt7          Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+11m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled up replica set cpu-bound-679b7f6c5 from 1 to 2
+11m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-84cd95759b from 2 to 1
+11m         Normal    SuccessfulDelete               replicaset/cpu-bound-84cd95759b         Deleted pod: cpu-bound-84cd95759b-zvzt7
+11m         Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5          Created pod: cpu-bound-679b7f6c5-7hkcs
+11m         Normal    Scheduled                      pod/cpu-bound-679b7f6c5-7hkcs           Successfully assigned atividade5/cpu-bound-679b7f6c5-7hkcs to minikube
+11m         Normal    Pulled                         pod/cpu-bound-679b7f6c5-7hkcs           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+11m         Normal    Created                        pod/cpu-bound-679b7f6c5-7hkcs           Container created
+11m         Normal    Started                        pod/cpu-bound-679b7f6c5-7hkcs           Container started
+11m         Normal    ScalingReplicaSet              deployment/cpu-bound                    Scaled down replica set cpu-bound-84cd95759b from 1 to 0
+11m         Normal    SuccessfulDelete               replicaset/cpu-bound-84cd95759b         Deleted pod: cpu-bound-84cd95759b-lwnbt
+11m         Normal    Killing                        pod/cpu-bound-84cd95759b-lwnbt          Stopping container cpu-bound
+9m58s       Normal    EvictedPod                     verticalpodautoscaler/cpu-bound-vpa     VPA Updater evicted Pod cpu-bound-679b7f6c5-7hkcs to apply resource recommendation.
+9m58s       Normal    Killing                        pod/cpu-bound-679b7f6c5-7hkcs           Stopping container cpu-bound
+9m58s       Normal    EvictedByVPA                   pod/cpu-bound-679b7f6c5-7hkcs           Pod was evicted by VPA Updater to apply resource recommendation.
+9m55s       Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5          Created pod: cpu-bound-679b7f6c5-ghkrx
+9m55s       Normal    Scheduled                      pod/cpu-bound-679b7f6c5-ghkrx           Successfully assigned atividade5/cpu-bound-679b7f6c5-ghkrx to minikube
+9m15s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-z9dgq           Readiness probe failed: Get "http://10.244.0.32:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+8m59s       Normal    Killing                        pod/cpu-bound-679b7f6c5-z9dgq           Stopping container cpu-bound
+8m59s       Normal    Scheduled                      pod/cpu-bound-679b7f6c5-7mmm7           Successfully assigned atividade5/cpu-bound-679b7f6c5-7mmm7 to minikube
+8m59s       Normal    EvictedPod                     verticalpodautoscaler/cpu-bound-vpa     VPA Updater evicted Pod cpu-bound-679b7f6c5-z9dgq to apply resource recommendation.
+8m59s       Normal    EvictedByVPA                   pod/cpu-bound-679b7f6c5-z9dgq           Pod was evicted by VPA Updater to apply resource recommendation.
+8m59s       Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5          Created pod: cpu-bound-679b7f6c5-7mmm7
+8m56s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-z9dgq           Readiness probe failed: Get "http://10.244.0.32:8000/matriz?tamanho=2": dial tcp 10.244.0.32:8000: connect: connection refused
+7m36s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7           Readiness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": read tcp 10.244.0.1:55376->10.244.0.35:8000: read: connection reset by peer
+7m6s        Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx           Readiness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": dial tcp 10.244.0.34:8000: connect: connection refused
+5m40s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7           Readiness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": dial tcp 10.244.0.35:8000: connect: connection refused
+5m11s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx           Readiness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": read tcp 10.244.0.1:59086->10.244.0.34:8000: read: connection reset by peer
+4m56s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7           Liveness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+4m16s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx           Readiness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+3m22s       Normal    Started                        pod/cpu-bound-679b7f6c5-7mmm7           Container started
+3m12s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx           Liveness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2m50s       Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7           Readiness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2m48s       Normal    Started                        pod/cpu-bound-679b7f6c5-ghkrx           Container started
+2m26s       Normal    Killing                        pod/cpu-bound-679b7f6c5-7mmm7           Container cpu-bound failed liveness probe, will be restarted
+112s        Normal    Killing                        pod/cpu-bound-679b7f6c5-ghkrx           Container cpu-bound failed liveness probe, will be restarted
+57s         Normal    Pulled                         pod/cpu-bound-679b7f6c5-7mmm7           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+50s         Normal    Created                        pod/cpu-bound-679b7f6c5-7mmm7           Container created
+27s         Normal    Pulled                         pod/cpu-bound-679b7f6c5-ghkrx           Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+24s         Normal    Created                        pod/cpu-bound-679b7f6c5-ghkrx           Container created

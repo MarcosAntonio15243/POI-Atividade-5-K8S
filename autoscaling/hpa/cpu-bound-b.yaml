@@ -1,0 +1,42 @@
+# HPA-B (conservadora): CPU em 80% do request ou memória média acima de 200Mi por pod,
+# 1 a 4 réplicas, sobe 1 pod por minuto e só desce depois de 5 minutos estável.
+# A memória usa valor absoluto: em repouso o memory-bound já ocupa ~65% do request, e uma
+# meta percentual seria ultrapassada com uma ou duas requisições simultâneas.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: cpu-bound-hpa
+  namespace: atividade5
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: cpu-bound
+  minReplicas: 1
+  maxReplicas: 4
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu
+      target:
+        type: Utilization
+        averageUtilization: 80
+  - type: Resource
+    resource:
+      name: memory
+      target:
+        type: AverageValue
+        averageValue: 200Mi
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 60
+      policies:
+      - type: Pods
+        value: 1
+        periodSeconds: 60
+    scaleDown:
+      stabilizationWindowSeconds: 300
+      policies:
+      - type: Pods
+        value: 1
+        periodSeconds: 60

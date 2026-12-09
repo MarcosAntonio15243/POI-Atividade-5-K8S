@@ -1,0 +1,26 @@
+# VPA-A (ampla): recria os pods com novos requests e limits de CPU e memória,
+# dentro de uma faixa folgada (50m a 2 CPUs, 128Mi a 1Gi).
+# minReplicas: 1 permite ao updater agir mesmo com uma só réplica (o padrão exige 2).
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: io-bound-vpa
+  namespace: atividade5
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: io-bound
+  updatePolicy:
+    updateMode: "Recreate"
+    minReplicas: 1
+  resourcePolicy:
+    containerPolicies:
+    - containerName: "*"
+      controlledResources: ["cpu", "memory"]
+      minAllowed:
+        cpu: 50m
+        memory: 128Mi
+      maxAllowed:
+        cpu: "2"
+        memory: 1Gi

@@ -1,0 +1,26 @@
+# VPA-B (restrita): recria os pods ajustando só os requests (os limits do manifesto ficam),
+# com teto baixo (100m a 500m de CPU, 128Mi a 512Mi de memória).
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: io-bound-vpa
+  namespace: atividade5
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: io-bound
+  updatePolicy:
+    updateMode: "Recreate"
+    minReplicas: 1
+  resourcePolicy:
+    containerPolicies:
+    - containerName: "*"
+      controlledResources: ["cpu", "memory"]
+      controlledValues: RequestsOnly
+      minAllowed:
+        cpu: 100m
+        memory: 128Mi
+      maxAllowed:
+        cpu: 500m
+        memory: 512Mi

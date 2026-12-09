@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/memory?size_mb=64&passes=3,RemoteDisconnected('Remote end closed connection without response'),16,2026-12-08T17:37:07Z,2026-12-08T17:38:11Z
+GET,/memory?size_mb=64&passes=3,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='150.165.85.77', port=6702): Read timed out. (read timeout=30)""))",3,2026-12-08T17:38:07Z,2026-12-08T17:38:08Z
+GET,/memory?size_mb=64&passes=3,HTTPError('502 Server Error: Bad Gateway for url: /memory?size_mb=64&passes=3'),101,2026-12-08T17:37:07Z,2026-12-08T17:38:12Z

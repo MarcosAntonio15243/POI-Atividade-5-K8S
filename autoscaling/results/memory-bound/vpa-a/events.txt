@@ -1,0 +1,194 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                     MESSAGE
+60m         Normal    Started                        pod/cpu-bound-84cd95759b-lwnbt             Container started
+60m         Normal    Started                        pod/cpu-bound-84cd95759b-zvzt7             Container started
+60m         Normal    Killing                        pod/cpu-bound-84cd95759b-lwnbt             Container cpu-bound failed liveness probe, will be restarted
+59m         Normal    Killing                        pod/cpu-bound-84cd95759b-zvzt7             Container cpu-bound failed liveness probe, will be restarted
+59m         Normal    Pulled                         pod/cpu-bound-84cd95759b-lwnbt             Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+59m         Normal    Created                        pod/cpu-bound-84cd95759b-lwnbt             Container created
+58m         Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5             Created pod: cpu-bound-679b7f6c5-z9dgq
+58m         Normal    ScalingReplicaSet              deployment/cpu-bound                       Scaled up replica set cpu-bound-679b7f6c5 from 0 to 1
+58m         Normal    Scheduled                      pod/cpu-bound-679b7f6c5-z9dgq              Successfully assigned atividade5/cpu-bound-679b7f6c5-z9dgq to minikube
+58m         Normal    Created                        pod/cpu-bound-679b7f6c5-z9dgq              Container created
+58m         Normal    Pulled                         pod/cpu-bound-679b7f6c5-z9dgq              Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Started                        pod/cpu-bound-679b7f6c5-z9dgq              Container started
+57m         Normal    Pulled                         pod/cpu-bound-84cd95759b-zvzt7             Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+57m         Normal    Created                        pod/cpu-bound-84cd95759b-zvzt7             Container created
+57m         Normal    ScalingReplicaSet              deployment/cpu-bound                       Scaled up replica set cpu-bound-679b7f6c5 from 1 to 2
+57m         Normal    ScalingReplicaSet              deployment/cpu-bound                       Scaled down replica set cpu-bound-84cd95759b from 2 to 1
+57m         Normal    SuccessfulDelete               replicaset/cpu-bound-84cd95759b            Deleted pod: cpu-bound-84cd95759b-zvzt7
+57m         Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5             Created pod: cpu-bound-679b7f6c5-7hkcs
+57m         Normal    Scheduled                      pod/cpu-bound-679b7f6c5-7hkcs              Successfully assigned atividade5/cpu-bound-679b7f6c5-7hkcs to minikube
+57m         Normal    Pulled                         pod/cpu-bound-679b7f6c5-7hkcs              Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+57m         Normal    Created                        pod/cpu-bound-679b7f6c5-7hkcs              Container created
+57m         Normal    Started                        pod/cpu-bound-679b7f6c5-7hkcs              Container started
+57m         Normal    ScalingReplicaSet              deployment/cpu-bound                       Scaled down replica set cpu-bound-84cd95759b from 1 to 0
+57m         Normal    SuccessfulDelete               replicaset/cpu-bound-84cd95759b            Deleted pod: cpu-bound-84cd95759b-lwnbt
+57m         Normal    Killing                        pod/cpu-bound-84cd95759b-lwnbt             Stopping container cpu-bound
+56m         Normal    EvictedPod                     verticalpodautoscaler/cpu-bound-vpa        VPA Updater evicted Pod cpu-bound-679b7f6c5-7hkcs to apply resource recommendation.
+56m         Normal    Killing                        pod/cpu-bound-679b7f6c5-7hkcs              Stopping container cpu-bound
+56m         Normal    EvictedByVPA                   pod/cpu-bound-679b7f6c5-7hkcs              Pod was evicted by VPA Updater to apply resource recommendation.
+56m         Normal    Scheduled                      pod/cpu-bound-679b7f6c5-ghkrx              Successfully assigned atividade5/cpu-bound-679b7f6c5-ghkrx to minikube
+56m         Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5             Created pod: cpu-bound-679b7f6c5-ghkrx
+55m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-z9dgq              Readiness probe failed: Get "http://10.244.0.32:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+55m         Normal    Scheduled                      pod/cpu-bound-679b7f6c5-7mmm7              Successfully assigned atividade5/cpu-bound-679b7f6c5-7mmm7 to minikube
+55m         Normal    Killing                        pod/cpu-bound-679b7f6c5-z9dgq              Stopping container cpu-bound
+55m         Normal    EvictedPod                     verticalpodautoscaler/cpu-bound-vpa        VPA Updater evicted Pod cpu-bound-679b7f6c5-z9dgq to apply resource recommendation.
+55m         Normal    SuccessfulCreate               replicaset/cpu-bound-679b7f6c5             Created pod: cpu-bound-679b7f6c5-7mmm7
+55m         Normal    EvictedByVPA                   pod/cpu-bound-679b7f6c5-z9dgq              Pod was evicted by VPA Updater to apply resource recommendation.
+55m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-z9dgq              Readiness probe failed: Get "http://10.244.0.32:8000/matriz?tamanho=2": dial tcp 10.244.0.32:8000: connect: connection refused
+53m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7              Readiness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": read tcp 10.244.0.1:55376->10.244.0.35:8000: read: connection reset by peer
+53m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx              Readiness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": dial tcp 10.244.0.34:8000: connect: connection refused
+51m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7              Readiness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": dial tcp 10.244.0.35:8000: connect: connection refused
+51m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx              Readiness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": read tcp 10.244.0.1:59086->10.244.0.34:8000: read: connection reset by peer
+51m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7              Liveness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+50m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx              Readiness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+49m         Normal    Started                        pod/cpu-bound-679b7f6c5-7mmm7              Container started
+49m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-ghkrx              Liveness probe failed: Get "http://10.244.0.34:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+49m         Warning   Unhealthy                      pod/cpu-bound-679b7f6c5-7mmm7              Readiness probe failed: Get "http://10.244.0.35:8000/matriz?tamanho=2": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+49m         Normal    Started                        pod/cpu-bound-679b7f6c5-ghkrx              Container started
+48m         Normal    Killing                        pod/cpu-bound-679b7f6c5-7mmm7              Container cpu-bound failed liveness probe, will be restarted
+48m         Normal    Killing                        pod/cpu-bound-679b7f6c5-ghkrx              Container cpu-bound failed liveness probe, will be restarted
+47m         Normal    Pulled                         pod/cpu-bound-679b7f6c5-7mmm7              Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+47m         Normal    Created                        pod/cpu-bound-679b7f6c5-7mmm7              Container created
+46m         Normal    Pulled                         pod/cpu-bound-679b7f6c5-ghkrx              Container image "cpu-bound:1.0" already present on machine and can be accessed by the pod
+46m         Normal    Created                        pod/cpu-bound-679b7f6c5-ghkrx              Container created
+46m         Normal    Scheduled                      pod/memory-bound-5db588d5bf-ltpdb          Successfully assigned atividade5/memory-bound-5db588d5bf-ltpdb to minikube
+46m         Normal    SuccessfulCreate               replicaset/memory-bound-5db588d5bf         Created pod: memory-bound-5db588d5bf-ltpdb
+46m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-5db588d5bf from 0 to 1
+45m         Normal    Killing                        pod/memory-bound-78864fcccb-cpz7f          Stopping container memory-bound
+45m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled down replica set memory-bound-78864fcccb from 1 to 0
+45m         Normal    SuccessfulDelete               replicaset/memory-bound-78864fcccb         Deleted pod: memory-bound-78864fcccb-cpz7f
+45m         Warning   Unhealthy                      pod/memory-bound-78864fcccb-cpz7f          Readiness probe failed: Get "http://10.244.0.6:8000/health": dial tcp 10.244.0.6:8000: connect: connection refused
+39m         Warning   Unhealthy                      pod/memory-bound-5db588d5bf-ltpdb          Liveness probe failed: Get "http://10.244.0.36:8000/health": dial tcp 10.244.0.36:8000: connect: connection refused
+37m         Warning   BackOff                        pod/memory-bound-5db588d5bf-ltpdb          Back-off restarting failed container memory-bound in pod memory-bound-5db588d5bf-ltpdb_atividade5(477e44cd-445f-412f-9b2a-c3695aeb7c3f)
+37m         Normal    Pulled                         pod/memory-bound-5db588d5bf-ltpdb          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+37m         Normal    Created                        pod/memory-bound-5db588d5bf-ltpdb          Container created
+37m         Normal    Started                        pod/memory-bound-5db588d5bf-ltpdb          Container started
+34m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-7df475db57 from 0 to 1
+34m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-9lcjb
+34m         Normal    Scheduled                      pod/memory-bound-7df475db57-9lcjb          Successfully assigned atividade5/memory-bound-7df475db57-9lcjb to minikube
+34m         Normal    Pulled                         pod/memory-bound-7df475db57-9lcjb          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+34m         Normal    Created                        pod/memory-bound-7df475db57-9lcjb          Container created
+34m         Normal    Started                        pod/memory-bound-7df475db57-9lcjb          Container started
+34m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled down replica set memory-bound-5db588d5bf from 1 to 0
+34m         Normal    SuccessfulDelete               replicaset/memory-bound-5db588d5bf         Deleted pod: memory-bound-5db588d5bf-ltpdb
+34m         Normal    Killing                        pod/memory-bound-5db588d5bf-ltpdb          Stopping container memory-bound
+33m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/memory-bound-hpa   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+33m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/memory-bound-hpa   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+31m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 2; reason: cpu resource utilization (percentage of request) above target
+31m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-7rwd8
+31m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-7df475db57 from 1 to 2
+31m         Normal    Scheduled                      pod/memory-bound-7df475db57-7rwd8          Successfully assigned atividade5/memory-bound-7df475db57-7rwd8 to minikube
+31m         Normal    Pulled                         pod/memory-bound-7df475db57-7rwd8          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+31m         Normal    Created                        pod/memory-bound-7df475db57-7rwd8          Container created
+31m         Normal    Started                        pod/memory-bound-7df475db57-7rwd8          Container started
+31m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-s7gth
+31m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 4; reason: cpu resource utilization (percentage of request) above target
+31m         Normal    Scheduled                      pod/memory-bound-7df475db57-s7gth          Successfully assigned atividade5/memory-bound-7df475db57-s7gth to minikube
+31m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-7df475db57 from 2 to 4
+31m         Normal    Scheduled                      pod/memory-bound-7df475db57-vhmxm          Successfully assigned atividade5/memory-bound-7df475db57-vhmxm to minikube
+31m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-vhmxm
+31m         Normal    Pulled                         pod/memory-bound-7df475db57-s7gth          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+31m         Normal    Pulled                         pod/memory-bound-7df475db57-vhmxm          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+31m         Normal    Started                        pod/memory-bound-7df475db57-s7gth          Container started
+31m         Normal    Created                        pod/memory-bound-7df475db57-s7gth          Container created
+31m         Normal    Created                        pod/memory-bound-7df475db57-vhmxm          Container created
+31m         Normal    Started                        pod/memory-bound-7df475db57-vhmxm          Container started
+31m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 5; reason: cpu resource utilization (percentage of request) above target
+31m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-pmwqg
+31m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-7df475db57 from 4 to 5
+31m         Normal    Scheduled                      pod/memory-bound-7df475db57-pmwqg          Successfully assigned atividade5/memory-bound-7df475db57-pmwqg to minikube
+31m         Normal    Pulled                         pod/memory-bound-7df475db57-pmwqg          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+31m         Normal    Started                        pod/memory-bound-7df475db57-pmwqg          Container started
+31m         Normal    Created                        pod/memory-bound-7df475db57-pmwqg          Container created
+30m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-wh7xf
+30m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 6; reason: cpu resource utilization (percentage of request) above target
+30m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-7df475db57 from 5 to 6
+30m         Normal    Scheduled                      pod/memory-bound-7df475db57-wh7xf          Successfully assigned atividade5/memory-bound-7df475db57-wh7xf to minikube
+30m         Normal    Pulled                         pod/memory-bound-7df475db57-wh7xf          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+30m         Normal    Created                        pod/memory-bound-7df475db57-wh7xf          Container created
+30m         Normal    Started                        pod/memory-bound-7df475db57-wh7xf          Container started
+29m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 8; reason: cpu resource utilization (percentage of request) above target
+29m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-wlzx2
+29m         Normal    Scheduled                      pod/memory-bound-7df475db57-wlzx2          Successfully assigned atividade5/memory-bound-7df475db57-wlzx2 to minikube
+29m         Normal    SuccessfulCreate               replicaset/memory-bound-7df475db57         Created pod: memory-bound-7df475db57-f2b7z
+29m         Normal    Scheduled                      pod/memory-bound-7df475db57-f2b7z          Successfully assigned atividade5/memory-bound-7df475db57-f2b7z to minikube
+29m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-7df475db57 from 6 to 8
+29m         Normal    Pulled                         pod/memory-bound-7df475db57-wlzx2          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+29m         Normal    Pulled                         pod/memory-bound-7df475db57-f2b7z          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+29m         Normal    Created                        pod/memory-bound-7df475db57-f2b7z          Container created
+29m         Normal    Created                        pod/memory-bound-7df475db57-wlzx2          Container created
+29m         Normal    Started                        pod/memory-bound-7df475db57-f2b7z          Container started
+29m         Normal    Started                        pod/memory-bound-7df475db57-wlzx2          Container started
+22m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled down replica set memory-bound-7df475db57 from 8 to 1
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-wh7xf
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-vhmxm
+22m         Normal    Killing                        pod/memory-bound-7df475db57-vhmxm          Stopping container memory-bound
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-7rwd8
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-f2b7z
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-s7gth
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-wlzx2
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-pmwqg
+22m         Normal    Killing                        pod/memory-bound-7df475db57-wh7xf          Stopping container memory-bound
+22m         Normal    Killing                        pod/memory-bound-7df475db57-pmwqg          Stopping container memory-bound
+22m         Normal    Killing                        pod/memory-bound-7df475db57-f2b7z          Stopping container memory-bound
+22m         Normal    Killing                        pod/memory-bound-7df475db57-7rwd8          Stopping container memory-bound
+22m         Normal    Killing                        pod/memory-bound-7df475db57-s7gth          Stopping container memory-bound
+22m         Normal    Killing                        pod/memory-bound-7df475db57-wlzx2          Stopping container memory-bound
+22m         Normal    ScalingReplicaSet              deployment/memory-bound                    Scaled up replica set memory-bound-756bb4f7f7 from 0 to 1
+22m         Normal    Scheduled                      pod/memory-bound-756bb4f7f7-vj6z8          Successfully assigned atividade5/memory-bound-756bb4f7f7-vj6z8 to minikube
+22m         Normal    SuccessfulCreate               replicaset/memory-bound-756bb4f7f7         Created pod: memory-bound-756bb4f7f7-vj6z8
+22m         Normal    Pulled                         pod/memory-bound-756bb4f7f7-vj6z8          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+22m         Normal    Created                        pod/memory-bound-756bb4f7f7-vj6z8          Container created
+22m         Normal    Started                        pod/memory-bound-756bb4f7f7-vj6z8          Container started
+22m         Normal    SuccessfulDelete               replicaset/memory-bound-7df475db57         Deleted pod: memory-bound-7df475db57-9lcjb
+22m         Normal    Killing                        pod/memory-bound-7df475db57-9lcjb          Stopping container memory-bound
+22m         Warning   Unhealthy                      pod/memory-bound-7df475db57-vhmxm          Readiness probe failed: Get "http://10.244.0.40:8000/health": dial tcp 10.244.0.40:8000: connect: connection refused
+22m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/memory-bound-hpa   invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+22m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/memory-bound-hpa   failed to get memory usage: did not receive metrics for targeted pods (pods might be unready)
+21m         Warning   Unhealthy                      pod/memory-bound-7df475db57-9lcjb          Readiness probe failed: Get "http://10.244.0.37:8000/health": dial tcp 10.244.0.37:8000: connect: connection refused
+21m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/memory-bound-hpa   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+19m         Normal    Scheduled                      pod/memory-bound-756bb4f7f7-vdt7h          Successfully assigned atividade5/memory-bound-756bb4f7f7-vdt7h to minikube
+19m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 2; reason: cpu resource utilization (percentage of request) above target
+19m         Normal    SuccessfulCreate               replicaset/memory-bound-756bb4f7f7         Created pod: memory-bound-756bb4f7f7-vdt7h
+19m         Normal    Pulled                         pod/memory-bound-756bb4f7f7-vdt7h          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+19m         Normal    Created                        pod/memory-bound-756bb4f7f7-vdt7h          Container created
+19m         Normal    Started                        pod/memory-bound-756bb4f7f7-vdt7h          Container started
+18m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 3; reason: cpu resource utilization (percentage of request) above target
+18m         Normal    Scheduled                      pod/memory-bound-756bb4f7f7-2rsm5          Successfully assigned atividade5/memory-bound-756bb4f7f7-2rsm5 to minikube
+18m         Normal    SuccessfulCreate               replicaset/memory-bound-756bb4f7f7         Created pod: memory-bound-756bb4f7f7-2rsm5
+17m         Normal    Pulled                         pod/memory-bound-756bb4f7f7-2rsm5          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+17m         Normal    Started                        pod/memory-bound-756bb4f7f7-2rsm5          Container started
+17m         Normal    Created                        pod/memory-bound-756bb4f7f7-2rsm5          Container created
+17m         Normal    SuccessfulRescale              horizontalpodautoscaler/memory-bound-hpa   New size: 4; reason: cpu resource utilization (percentage of request) above target
+16m         Normal    SuccessfulCreate               replicaset/memory-bound-756bb4f7f7         Created pod: memory-bound-756bb4f7f7-stzmg
+16m         Normal    Scheduled                      pod/memory-bound-756bb4f7f7-stzmg          Successfully assigned atividade5/memory-bound-756bb4f7f7-stzmg to minikube
+16m         Normal    Pulled                         pod/memory-bound-756bb4f7f7-stzmg          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+16m         Normal    Started                        pod/memory-bound-756bb4f7f7-stzmg          Container started
+16m         Normal    Created                        pod/memory-bound-756bb4f7f7-stzmg          Container created
+11m         Normal    SuccessfulDelete               replicaset/memory-bound-756bb4f7f7         Deleted pod: memory-bound-756bb4f7f7-2rsm5
+11m         Normal    Killing                        pod/memory-bound-756bb4f7f7-2rsm5          Stopping container memory-bound
+11m         Normal    Killing                        pod/memory-bound-756bb4f7f7-stzmg          Stopping container memory-bound
+11m         Normal    SuccessfulDelete               replicaset/memory-bound-756bb4f7f7         Deleted pod: memory-bound-756bb4f7f7-stzmg
+11m         Normal    Killing                        pod/memory-bound-756bb4f7f7-vdt7h          Stopping container memory-bound
+11m         Normal    SuccessfulDelete               replicaset/memory-bound-756bb4f7f7         Deleted pod: memory-bound-756bb4f7f7-vdt7h
+11m         Normal    Scheduled                      pod/memory-bound-86f8f86b76-7zm2x          Successfully assigned atividade5/memory-bound-86f8f86b76-7zm2x to minikube
+11m         Normal    SuccessfulCreate               replicaset/memory-bound-86f8f86b76         Created pod: memory-bound-86f8f86b76-7zm2x
+11m         Normal    SuccessfulDelete               replicaset/memory-bound-756bb4f7f7         Deleted pod: memory-bound-756bb4f7f7-vj6z8
+11m         Normal    ScalingReplicaSet              deployment/memory-bound                    (combined from similar events): Scaled down replica set memory-bound-756bb4f7f7 from 1 to 0
+11m         Normal    Killing                        pod/memory-bound-756bb4f7f7-vj6z8          Stopping container memory-bound
+10m         Warning   Unhealthy                      pod/memory-bound-756bb4f7f7-stzmg          Readiness probe failed: Get "http://10.244.0.48:8000/health": dial tcp 10.244.0.48:8000: connect: connection refused
+4m59s       Warning   Unhealthy                      pod/memory-bound-86f8f86b76-7zm2x          Liveness probe failed: Get "http://10.244.0.49:8000/health": dial tcp 10.244.0.49:8000: connect: connection refused
+4m32s       Warning   Unhealthy                      pod/memory-bound-86f8f86b76-7zm2x          Readiness probe failed: Get "http://10.244.0.49:8000/health": dial tcp 10.244.0.49:8000: connect: connection refused
+4m29s       Warning   BackOff                        pod/memory-bound-86f8f86b76-7zm2x          Back-off restarting failed container memory-bound in pod memory-bound-86f8f86b76-7zm2x_atividade5(79d73022-1dfe-422c-916f-f931339a4223)
+4m22s       Normal    Pulled                         pod/memory-bound-86f8f86b76-7zm2x          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+4m20s       Normal    Started                        pod/memory-bound-86f8f86b76-7zm2x          Container started
+4m20s       Normal    Created                        pod/memory-bound-86f8f86b76-7zm2x          Container created
+4m11s       Normal    EvictedPod                     verticalpodautoscaler/memory-bound-vpa     VPA Updater evicted Pod memory-bound-86f8f86b76-7zm2x to apply resource recommendation.
+4m11s       Normal    SuccessfulCreate               replicaset/memory-bound-86f8f86b76         Created pod: memory-bound-86f8f86b76-qsmtl
+4m11s       Normal    Killing                        pod/memory-bound-86f8f86b76-7zm2x          Stopping container memory-bound
+4m11s       Normal    EvictedByVPA                   pod/memory-bound-86f8f86b76-7zm2x          Pod was evicted by VPA Updater to apply resource recommendation.
+4m11s       Normal    Scheduled                      pod/memory-bound-86f8f86b76-qsmtl          Successfully assigned atividade5/memory-bound-86f8f86b76-qsmtl to minikube
+4m8s        Normal    Pulled                         pod/memory-bound-86f8f86b76-qsmtl          Container image "memory-bound:1.0" already present on machine and can be accessed by the pod
+4m7s        Normal    Created                        pod/memory-bound-86f8f86b76-qsmtl          Container created
+4m7s        Normal    Started                        pod/memory-bound-86f8f86b76-qsmtl          Container started
